@@ -2,7 +2,7 @@ def assign_good_and_evil(graph):
     labels = {}
     opposite = {'good': 'evil', 'evil': 'good'}
 
-    for node in graph.nodes():
+    for node in graph.nodes:
         if node not in labels:
             labels[node] = 'good'
             queue = [node]
